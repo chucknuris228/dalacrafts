@@ -3,7 +3,7 @@
 var box=document.getElementById("wheel");if(!box)return;
 var cv=box.querySelector("canvas"),ctx=cv.getContext("2d"),N=40,R=[],dpr=Math.min(devicePixelRatio||1,2),W,H,t0=performance.now(),drag=null,glaze=null,fired=false;
 var CL=getComputedStyle(document.documentElement).getPropertyValue("--clay").trim()||"#b9582f";
-function reset(){R=[];for(var i=0;i<N;i++){var y=i/(N-1);R.push(.20+.05*Math.sin(y*Math.PI))}glaze=null;fired=false;draw()}
+function reset(){R=[];for(var i=0;i<N;i++){var y=i/(N-1);R.push(.17+.09*Math.sin(y*Math.PI*.95))}glaze=null;fired=false;draw()}
 function size(){var r=box.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
 function hex(c,a){c=c.replace("#","");if(c.length==3)c=c.split("").map(function(x){return x+x}).join("");var n=parseInt(c,16);return"rgba("+(n>>16&255)+","+(n>>8&255)+","+(n&255)+","+a+")"}
 function geo(){var cx=W/2,top=H*.2,bot=H*.74,h=bot-top,s=Math.min(W,H)*.9;return{cx:cx,top:top,bot:bot,h:h,s:s}}
