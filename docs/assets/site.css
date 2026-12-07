@@ -47,7 +47,9 @@ section{padding:clamp(70px,10vw,130px) 0}
 .btn.light{background:var(--paper);color:var(--ink)}
 .btn.line{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
 .hero{padding:120px 0 0;position:relative;overflow:hidden}
-.hero .tag{margin-bottom:16px}
+.hero .tag{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.hero .tag span{font:600 clamp(16px,1.8vw,22px)/1 'IBM Plex Sans',sans-serif;letter-spacing:-.01em;text-transform:none;color:var(--ink);background:var(--paper2);padding:12px 18px;border-radius:99px}
+.hero .tag span:first-child{background:var(--clay);color:#fff}
 .hero h1{font-weight:300;letter-spacing:-.055em;line-height:.88;font-size:clamp(58px,10.5vw,168px)}
 .hero h1 b{font-weight:700;color:var(--clay)}
 .hero h1 span{display:block;opacity:0;transform:translateY(50px);animation:up 1s cubic-bezier(.2,.7,.2,1) forwards}
@@ -56,7 +58,7 @@ section{padding:clamp(70px,10vw,130px) 0}
 .hero .row{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(20px,4vw,60px);align-items:end;margin-top:clamp(20px,3vw,40px)}
 @media(max-width:860px){.hero .row{grid-template-columns:1fr}}
 .hero .txt{padding-bottom:30px}
-.hero .lead{margin:0 0 26px}
+.hero .lead{margin:0 0 26px;font-size:clamp(19px,2vw,24px);color:var(--ink)}
 .hero .btns{display:flex;gap:10px;flex-wrap:wrap}
 .trio{display:flex;align-items:flex-end;justify-content:flex-end;gap:clamp(10px,2vw,24px)}
 .trio>div{flex:none;background:var(--paper2)}
